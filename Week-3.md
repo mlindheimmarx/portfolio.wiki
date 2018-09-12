@@ -1,0 +1,9 @@
+On Wednesday, I started working on my new project: 3d polygons. I started writing code for representing one triangle in 3d space projected onto the 2d screen. One thing I got caught on was the math: I didn't know what coordinates to use, and I didn't know how to project those on to a plane. I went home with that problem and did the written math and derived working equations.
+
+On Thursday, I coded in the math, and realized I had a problem, not with the code working, but with the code's elegance: the camera's location was stored in spherical coordinates, but the points’ locations were stored in cylindrical coordinates. It was hacky, but I left it like that because the math worked out well. That day, I finished it, but could not get the triangle to render. I went home with it still not showing.
+
+On Friday, I realized that I accidentally had made the triangle tiny and in the lower left hand corner. Once I fixed this, I ran into one last problem: the triangle wouldn't move, even though I moved the points. It definitely should've, but kivy appears not to like moving polygon points. I fixed this with another hacky solution: I cleared the canvas and redrew the triangle with new points every frame. With this technique, it worked, and I could draw 3d triangles. I decided to make the simplest polyhedron, out of 3d triangles. This worked, but since I didn't know what triangles to draw first, from certain angles, you could see directly through it.
+
+On Monday, I tried to fix this, rendering in order of surface norm length along the axis from the origin to the camera. This was a misguided solution, and failed completely, leaving the program unable to render any of the polygons.
+
+On Tuesday, I changed the render order algorithm to go by average distance from the camera rather than surface norms. This allowed all of my polygons to be shown, but as yet has not fixed the render order problem.
