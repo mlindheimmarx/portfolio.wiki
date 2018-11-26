@@ -1,5 +1,3 @@
-Week 9:
-
 Note: this week we went on the trip, so I only have information on Monday, Tuesday, and Wednesday.
 This week, I worked on alternative methods of drawing that would take less time. My drawing method up until now has been following a single point as the discs turn, moving it around the paper, drawing lines in between consecutive points. However, I had a key insight: the drawings come out in “petals”: this means that I could draw one petal and then copy-paste it rotated around a central point, enough times to make a complete pattern. However, since image copy-paste is very slow, I moved instead to a paradigm where for a pattern with _n_ petals, the program would do calculations for one petal and then draw them all at once. This cut the runtime from _k_ to _k_/_n_. This took me through Tuesday to program.
 
