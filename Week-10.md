@@ -1,5 +1,3 @@
-Week 10:
-
 This week I was quite sick and could only come in on Thursday, but still got a lot of work done at home: as a result, this week I will have a more nebulous entry.
 
 This week, the machine was being moved to San Diego; when it comes back, I will be able to test my prediction software for the first time. Since I could not help with the machine and I believe all of my math to be correct, I spent my time making small optimizations in the code. I will summarize them here.
