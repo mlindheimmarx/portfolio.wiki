@@ -1,0 +1,8 @@
+Week 9:
+
+Note: this week we went on the trip, so I only have information on Monday, Tuesday, and Wednesday.
+This week, I worked on alternative methods of drawing that would take less time. My drawing method up until now has been following a single point as the discs turn, moving it around the paper, drawing lines in between consecutive points. However, I had a key insight: the drawings come out in “petals”: this means that I could draw one petal and then copy-paste it rotated around a central point, enough times to make a complete pattern. However, since image copy-paste is very slow, I moved instead to a paradigm where for a pattern with _n_ petals, the program would do calculations for one petal and then draw them all at once. This cut the runtime from _k_ to _k_/_n_. This took me through Tuesday to program.
+
+![new petal calculation](https://raw.githubusercontent.com/mlindheimmarx/portfolio/master/images/petals.png)
+
+However, there could be a theoretical better way: a Bezier curve. What if, instead of the time-consuming operation of drawing lines between consecutive points, I could collect them in a list, and then draw a single Bezier curve going through all of the points? I worked on this on Wednesday. I used the module `aggdraw`. There were two issues, one of which was programmatical and one was logistical. The programming issue was that `aggdraw` is a very buggy module that often draws a series of straight lines instead of a Bezier curve for no apparent reason (it’s a documented bug). However, the logistical issue was much more important: due to efficiency, the (quite complex) calculation and drawing of a curve that goes through all the points must necessarily take longer than drawing individual lines between the points.
