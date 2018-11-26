@@ -1,0 +1,3 @@
+I was only here Monday due to my Mock Trial trip. However, I believe that I have found the solution to my problems: while I have assumed that initial angles [0, 0] would be the pen-holding rods at the bottoms of their discs, they should actually be not at the bottoms but at the far rights of their discs, as I am using 0 and not 270 (-90) degrees as my zero. Unfortunately, that is all the insight I can offer for this week, as I have been gone for the rest of it.
+
+![due to the angle shift, this pattern is now drawn correctly.](https://raw.githubusercontent.com/mlindheimmarx/portfolio/master/images/pattern3.png)
