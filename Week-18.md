@@ -1,5 +1,11 @@
 This week, I fully completed my new UI. It is now fully aesthetically constructed, but the buttons do not interface correctly with the board and wheels yet. There are three issues left, which I will address in increasing order of magnitude.
+
 First, a simple issue is that just for elegance I want a very thin rectangle in the UI. However, I could not understand how to draw a rectangle filled with a color just in kivy, so I ended up drawing rather a single white image which has been stretched to accommodate the size. I assume that there is a way around this, but this hacky solution works for now and causes no issues at all—it is just inelegant.
+
 Next, a larger issue is that the UI must interface with the drawing program, which, as I assessed in the previous portfolio, will need a token-based interface between the two programs. I do not believe that this should take too long to implement once I fully understand how to write networking code between them. I believe that this should be a client-server model.
+
 The biggest issue, of course, is getting the UI to contact the motors, and I do not fully understand why this is not working as of now. The code regarding the motors and the code regarding the buttons has been copied over in its entirety from the previous revision, so needless to say this is causing me a lot of confusion. My guess is that I have at some point missed a step in initializing the motors.
+
+The root issue is that SlushEngine is poorly documented, and I cannot really understand what I am doing wrong other than failing to copy over working code correctly. As I stated before, an initialization issue is my prime suspect, but I would not be surprised the issue were something far more complex than that. If I were to understand Slush better, then I would be able to write better code for it, so I might personally document it for myself and other DPEA students at some point.
+
 This week I also fully commented my code for the `spiro` repository, making it much more readable. It should now be fully understandable by anyone else and should comport to DPEA style.
