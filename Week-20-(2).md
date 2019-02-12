@@ -1,0 +1,9 @@
+This week, I got my UI and design generator to work together. I ended up using `subprocess` to do this.
+
+The largest issue I struggled with was that my design would not refresh easily. I would reload the image with the kivy `Image` function `reload` multiple times, and it would still not refresh. It would first show a black screen, and then upon another later refresh show the new image. However, I later discovered that this is because kivy does not like refreshing if the saved image is larger than its displayed size for some inscrutable reason. By resizing the image I generate, I was able to get the refresh to work.
+
+There are still two issues to be fixed. I expect that one will be fixed next week and the other will be fixed in the following two at the longest.
+
+The first is that the gearing is off: the yellow, blue, and white discs are geared 5:1, 5:1, and 50:1 respectively, but the white disc seems to be slightly off. I will fix that by slightly modifying the value of the speeds that the UI sets the motors at to account for the difference. Then I will need to test the new number extensively, with both slow and fast designs, to see if there is an actual improvement overall.
+
+The second is that the design generator is not perfect. In two cases, it does not generate a correct design. When the speeds of the yellow and blue discs are the same, it generates a blank pattern, and when any speed is set to 0, it returns an error and generates no pattern at all. Since this is a programmatical error that does not need to be tested extensively, I will deal with it after the gearing issue.
