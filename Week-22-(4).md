@@ -1,0 +1,7 @@
+This week, I discovered that you can clip off the ends of the pens I am using to see the internal ink reservoir, and have done that to every pen. Now one can generally see if a pen is fresh or has been used before. I need to start using a single pen until it runs out of ink instead of switching them in order to preserve the freshness of the pens.
+
+I created a distance metric on my code that calculates for any drawing how far the pen will move over the paper in total. It is often surprisingly high, often between 1 and 5 miles. Concomitantly to this, I have started to run tests on how long it takes for a pen to run out of ink. However, as many of these pens have drawn several miles at this point, it might take a very long time.
+
+I have also started setting up the logical safeguards that will allow the machine to create all patterns. Currently, it breaks when the yellow and blue speed are the same, or when the white speed is 0. In the case that the white speed is 0, I will need to ignore the normal logic and treat the paper as stationary, which will be quite easy. In the case of the same speeds, I will need to check my logic carefully, as it currently draws blank drawings for no apparent reason.
+
+With luck, the logic will all work next week.
