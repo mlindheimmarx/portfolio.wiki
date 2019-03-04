@@ -1,0 +1,7 @@
+The program now understands how many rotations there will be, but the amount of the rotation that it draws has ceased to work. In other words, now it completes the drawing, but with a large part invisible, while before it did not complete the drawing, but the whole thing was visible. I assume that the main cause of this is faulty logic in the draw cycle wherein it actually draws the petal, so I will need to examine the code very closely to fix it.
+
+I have also been considering the math required to make arbitrary drawings on the Spirograph, which is not only a capability that I would find very interesting, but also a capability that has been separately requested by almost all the people I know who have seen the device. Of course, as can be seen from the curved diamonds that the machine draws when the white disc is stationary, the machine is effectively drawing in a hyperbolic space, which makes drawing perfect Euclidean lines difficult.
+
+The solution would have to be to dynamically control the speeds of the yellow and blue discs, keeping them variable and not constant. They would have to be very finely tuned and there could be very little error. The equation for their variable speeds to make the machine draw a line should not be very difficult, but controlling them to make them do just that would be.
+
+Ideally, the logic will be fixed soon, and this extended capability will be implemented shortly after.
