@@ -1,0 +1,7 @@
+This week I mostly tested new patterns in the EA, as I can work on the prediction algorithm from home, but cannot test new designs except with the machine until it is done. At home, I attempted to get the program to graph the design with a parametric equation, which, if simple enough, would be more efficient. However, once I had calculated the final equation necessary, I discovered that it was not, in fact, simple enough...
+
+![never mind then](https://raw.githubusercontent.com/mlindheimmarx/portfolio/master/images/equation.jpg)
+
+However, I do intend on testing to see if it is faster than my more rudimentary code which effectively does the same thing. I very much doubt it though, seeing as it is a parametric equation that is in no way clear or clean.
+
+In the EA, I figured out some new interesting patterns, largely by offsetting the wheels by just off a clean factor. For instance, while I had before tried 600-601 and 600-1 (in yellow-blue format), this week I tried 600-301, 600-201, 600-299, and others. I wish it worked better than it did--it forms an acceptable pattern, but if the ratio is too high, the pattern will look like a complete mess. I would stick to pairings close to 1:1 and 1:0 just for the aesthetics.
