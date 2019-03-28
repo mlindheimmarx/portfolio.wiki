@@ -1,0 +1,7 @@
+This week, I have my code working fully at home, although I have not yet committed it. At the EA, I continue to be testing different designs, this time with having the speed of the machine change in the middle of the drawing. I have gotten the device to create several irregular shapes this way, which are rather interesting in different ways.
+
+The first is a kind of direct combination: for example, one half of a four-sided star combined with one half of a six-sided star forms an irregular five-sided star. This shows that I am able to create an elegant and clean pattern from more than one base form without any obvious break in the drawing.
+
+The second is the most obvious type of combination: one drawing over another. With these, I can see how different parameters affect the drawing directly. For instance, if I draw one piece with the blue diameter at 3 inches and the yellow diameter at 1, and then without moving the paper or changing the speeds move the rods so the blue diameter is 1 inch and the yellow diameter is 3, then I can see directly how that makes the drawing different.
+
+The third is a somewhat strange one, to which I see no artistic merit and only do for tests. In it, I let the discs run for some time, then hold one with my hand to change the disc alignment. This is only significant for patterns with small speed least common multiples, though, as usually the disc angles run the gamut from 0 to 360 degrees with reasonable continuity.
